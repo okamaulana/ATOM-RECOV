@@ -16,4 +16,7 @@ ATOM RECOV merupakan alat pemulihan arsip digital yang dirancang untuk membantu 
 **Tujuan:** Membantu pengguna memulihkan akses ke file arsip milik sendiri atau file yang pengguna memiliki izin untuk mengakses.
 
 SCREENSHOT :  
-<img width="1080" height="1350" alt="1" src="https://github.com/user-attachments/assets/d7db4d68-9bf5-470d-8dcb-7c1c32f8f5da" />
+<img width="1365" height="744" alt="Screenshot 2026-12-08 135956" src="https://github.com/user-attachments/assets/a7ccce33-febf-4e35-97d7-f64f8d10a5bf" />  
+<img width="1365" height="744" alt="Screenshot 2026-12-08 140009" src="https://github.com/user-attachments/assets/21986d83-d90e-487e-a6db-5fc0a3c37f9b" />
+
+
